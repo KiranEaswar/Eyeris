@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" src="Images/3D_front.png">
+    <source media="(prefers-color-scheme: dark)" srcset="Images/3D_front.png">
     <img src="assets/logo-light.png" alt="Eyeris" width="300">
   </picture>
 </p>
