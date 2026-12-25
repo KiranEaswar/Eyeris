@@ -26,7 +26,7 @@ I have not tested it yet, because I haven't gotten my hands on it yet. Updates w
 
 ## Current features
 
-- 16 MHz crystal, external HSE clock, for ease of use.
+- 12 MHz crystal, external HSE clock, for ease of use.
 - 6 servo headers, serving the following configurations:
 
   | Header | Function |
