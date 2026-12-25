@@ -7495,7 +7495,7 @@
 				)
 			)
 		)
-		(property "Value" "16MHz"
+		(property "Value" "12MHz"
 			(at 115.57 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9598,7 +9598,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "47e68f9f-c822-4e45-a5ef-2fc1fdb1bce7")
 		(property "Reference" "R8"
 			(at 49.276 124.714 90)
@@ -10481,7 +10481,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "6e0fb6c6-19e8-4f5f-8fb5-b9fe899aaeaa")
 		(property "Reference" "R7"
 			(at 75.946 117.094 90)
@@ -12407,7 +12407,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "bdf8b4ce-2bbd-422e-9d0b-b5366d7406ef")
 		(property "Reference" "R6"
 			(at 110.236 59.436 90)
@@ -13602,7 +13602,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1000u"
+		(property "Value" "470u"
 			(at 96.52 80.3909 0)
 			(show_name no)
 			(do_not_autoplace no)
